@@ -28,7 +28,7 @@
     <TargetFramework>net48</TargetFramework>
   </PropertyGroup>
 
-  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <DefineConstants>NETFX</DefineConstants>
   </PropertyGroup>
